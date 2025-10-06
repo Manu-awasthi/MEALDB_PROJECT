@@ -1,0 +1,28 @@
+#meal-img{
+    width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+#meal-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+#meal-btn {
+  background-color: #ff7b00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover animation */
+#meal-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(255, 123, 0, 0.4);
+  background-color: #ff9100;
+}
